@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Deploying-Machine-Learning-Models-in-Cloud-Docker-Kubernetes-
 This project demonstrates how to train a machine learning model, containerize it using Docker, and deploy it as a REST API with Flask. It is designed to showcase the practical application of machine learning in real-world scenarios by providing a scalable and easily deployable solution.
 
@@ -26,3 +27,7 @@ This project demonstrates how to train a machine learning model, containerize it
 2. Install dependencies:
    ```bash
    pip install -r requirements.txt
+=======
+# Deploying-Machine-Learning-Models-in-Cloud-Docker-Kubernetes
+This project demonstrates a complete MLOps workflow: training a scikit-learn model, serving it via a Flask API, and packaging the application with Docker for scalable, cloud-native deployment.
+>>>>>>> 75a49881f1ba53c05976bb3f4870c90b0fe8f16e
